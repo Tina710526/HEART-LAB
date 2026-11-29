@@ -10,7 +10,7 @@ const nodes=[
 {id:"H",title:"健康追星與心理界線",group:"green",tag:"如何好好地喜歡",summary:"健康追星不是要求自己少喜歡，而是保留選擇權、照顧基本生活，並讓情緒支持不只來自單一地方。",evidence:["S002、S009：粉絲認同、社會連結與社群歸屬的正向面向。","S004、S006、S011：補充 FoMO、網路使用與心理需求的研究線索。"],limit:"這些生活界線是根據多篇研究整理出的自我照顧提醒，不是單篇研究驗證的固定療法或診斷標準。",wiki:[["健康追星與心理界線","02_KNOWLEDGE/05_如何好好地喜歡/健康追星與心理界線.md"]],sources:["S002","S004","S006","S009","S011"]},
 {id:"I",title:"研究方法與證據判讀",group:"green",tag:"小小研究員",summary:"理解一個研究前，先看研究找了誰、用了什麼方法，以及研究設計能支持多大的推論。樣本大不代表一定有代表性。",evidence:["S001–S013：涵蓋文獻回顧、質性訪談、量化問卷與統計模型。"],limit:"相關、模型路徑與中介分析都不能自動當成因果證據；一般心理學研究也不等於 K-pop 專屬研究。",wiki:[["研究方法與證據判讀","02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md"]],sources:["S001","S002","S003","S004","S005","S006","S007","S008","S009","S010","S011","S012","S013"]}
 ];
-const grid=document.getElementById("node-grid"),panel=document.getElementById("detail-panel");
+const grid=document.getElementById("node-grid"),panel=document.getElementById("detail-panel"),relationList=document.getElementById("relation-list");
 const palette={blue:"#d8eff9",pink:"#f8dfeb",green:"#dff1e7"};
 function makeLink(label,url){const a=document.createElement("a");a.href=url;a.textContent=label;const arrow=document.createElement("span");arrow.textContent="↗";a.appendChild(arrow);return a;}
 function selectNode(node,button){grid.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
@@ -28,5 +28,16 @@ const sl=document.createElement("div");sl.className="link-list";
 node.sources.forEach(id=>{const n=Number(id.slice(1));sl.appendChild(makeLink(id+"｜開啟研究紀錄","01_SOURCES/source_"+String(n).padStart(3,"0")+".md"));});wrap.appendChild(sl);
 panel.replaceChildren(wrap);
 }
-nodes.forEach(node=>{const b=document.createElement("button");b.type="button";b.className="node-card";b.style.setProperty("--node-color",palette[node.group]);b.setAttribute("aria-pressed","false");const code=document.createElement("span");code.className="node-code";code.textContent="NODE "+node.id;const title=document.createElement("strong");title.textContent=node.title;const sub=document.createElement("small");sub.textContent=node.tag;b.append(code,title,sub);b.addEventListener("click",()=>selectNode(node,b));grid.appendChild(b);});
+nodes.forEach(node=>{const b=document.createElement("button");b.type="button";b.className="node-card";b.style.setProperty("--node-color",palette[node.group]);b.setAttribute("aria-pressed","false");b.setAttribute("aria-controls","detail-panel");b.setAttribute("aria-label","查看節點 "+node.id+"："+node.title+"，"+node.tag);const code=document.createElement("span");code.className="node-code";code.textContent="NODE "+node.id;const title=document.createElement("strong");title.textContent=node.title;const sub=document.createElement("small");sub.textContent=node.tag;b.append(code,title,sub);b.addEventListener("click",()=>selectNode(node,b));grid.appendChild(b);});
+const relations=[
+{from:"A",to:"B",label:"A → B｜熟悉感延伸到擬社會連結",kind:"concept"},
+{from:"B",to:"C",label:"B → C｜從個人連結走向粉絲社群",kind:"concept"},
+{from:"C",to:"D",label:"C → D｜社群參與與錯失焦慮",kind:"concept"},
+{from:"D",to:"E",label:"D — E｜S006：FoMO 與問題性網路使用正相關",kind:"stat"},
+{from:"F",to:"G",label:"F → G｜從收藏意義延伸到消費心理",kind:"concept"},
+{from:"C",to:"H",label:"C → H｜保留社群支持與生活界線",kind:"practice"},
+{from:"E",to:"H",label:"E → H｜留意網路使用對生活的影響",kind:"practice"},
+{from:"G",to:"H",label:"G → H｜把預算與自主選擇放回消費決定",kind:"practice"}
+];
+relations.forEach(rel=>{const b=document.createElement("button");b.type="button";b.className="relation-chip";b.dataset.kind=rel.kind;b.textContent=rel.label;b.setAttribute("aria-label","前往節點 "+rel.to+"；"+rel.label);b.addEventListener("click",()=>{const target=nodes.find(n=>n.id===rel.to);const targetButton=Array.from(grid.querySelectorAll("button")).find(el=>el.querySelector(".node-code")?.textContent==="NODE "+rel.to);if(target&&targetButton){selectNode(target,targetButton);targetButton.focus();}});relationList.appendChild(b);});
 })();
