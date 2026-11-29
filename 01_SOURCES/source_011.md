@@ -44,3 +44,12 @@ Yue, X., & Cui, X. (2026). Celebrity worship and empty self. *BMC Psychology, 14
 - S005：FoMO 的心理學基礎。
 - S006：K-pop 粉絲 FoMO 與問題性網路使用的相關。
 - S009：粉絲互動與虛擬社群歸屬感。
+
+
+## 知識地圖與 Wiki 雙向連結
+
+- **知識地圖節點：** H、I
+- **對應知識頁：**
+  - [健康追星與心理界線](../02_KNOWLEDGE/05_如何好好地喜歡/健康追星與心理界線.md)
+  - [研究方法與證據判讀](../02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md)
+- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md)｜[研究來源索引](README.md)
