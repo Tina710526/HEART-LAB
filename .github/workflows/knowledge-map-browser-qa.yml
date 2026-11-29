@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - heart-lab-v2-upgrade
+      - main
     paths:
       - "knowledge-map.html"
       - "knowledge-map.css"
