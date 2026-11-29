@@ -29,6 +29,7 @@
 - [x] Wiki 導覽列出 11 頁知識頁。
 - [x] 研究來源索引列出 13 筆來源卡。
 - [x] 簡報末頁包含 Wiki 導覽、來源索引與知識地圖入口。
+- [x] 以 GitHub 目前分支的完整檔案樹核對 Wiki／來源索引及 V2 文件的相對 Markdown 連結；本次檢查的導覽頁連結均能對應到存在的檔案。
 - [x] README 與繳交導覽說明目前 V2 所在分支，避免誤以為正式 Pages 已更新。
 
 ## 本階段尚未完成的驗證
@@ -39,6 +40,21 @@
 - [ ] 完成 V2 分支完整 18 頁的 Chrome／Edge 實際操作複測。
 - [ ] 確認新版部署後 GitHub Pages 的正式網址與部署狀態。
 - [ ] 取得使用者實際測試結果後，更新 HTML QA，不以靜態檢查取代實機驗收。
+
+## 連結完整性檢查（2026-11-29）
+
+以 GitHub API 取得 `heart-lab-v2-upgrade` 分支的完整檔案樹（63 個檔案／項目，未截斷），並檢查：
+
+| 文件 | 相對連結數 | 找不到目標 |
+|---|---:|---:|
+| `02_KNOWLEDGE/README.md` | 16 | 0 |
+| `01_SOURCES/README.md` | 18 | 0 |
+| `TRACEABILITY_MATRIX.md` | 0 | 0 |
+| `AI_WORKFLOW_PROMPT_KIT.md` | 0 | 0 |
+| `V2_EXECUTION_LOG.md` | 0 | 0 |
+| `V2_UPGRADE_PLAN.md` | 0 | 0 |
+
+**限制：**此檢查確認 Markdown 相對連結目標存在，不代表瀏覽器已逐一點開，也不代表 GitHub Pages 已部署。
 
 ## 本次反思
 
