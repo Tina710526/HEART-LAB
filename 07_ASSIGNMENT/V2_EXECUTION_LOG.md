@@ -214,3 +214,16 @@
 測試執行紀錄：https://github.com/Tina710526/HEART-LAB/actions/runs/46276294167
 
 本輪只更新 heart-lab-v2-upgrade 開發分支，未合併 main，未部署正式 GitHub Pages。
+
+### V2-17｜Wiki 完整度、來源追溯與跨頁連結複查（2026-11-29）
+
+- [x] 逐頁檢查 11 頁 Wiki；11/11 均包含核心概念、主要證據與閱讀界線快速導讀。
+- [x] 檢查 11 頁中提及的研究來源 ID，均能找到對應來源卡連結。
+- [x] 檢查 11 頁 Wiki、Wiki README、來源索引、知識地圖與概念關係文件的 Markdown 相對連結，未發現失效目標。
+- [x] 小卡收藏頁補入 S013 美國 K-pop CD 購買者研究，並連回 S012 來源卡以區分稀缺感／FoMO 證據。
+- [x] 健康追星頁補上 S012 自我控制調節係數 β=.181 與作者緩衝解讀不一致的限制。
+- [x] FoMO 追星社群頁補上 S005 理論來源卡連結。
+- [x] 新增 05_QUALITY_CONTROL/WIKI_CONTENT_AUDIT.md，記錄範圍、修正與尚未驗收事項。
+- [ ] 外部 DOI／PDF 連結逐一重開、GitHub Markdown 呈現與手機版閱讀：待後續驗收。
+
+**驗證界線：**本輪完成的是內容一致性、來源追溯與相對連結靜態檢查；不代表正式網站已部署或所有頁面已完成瀏覽器視覺驗收。只更新 heart-lab-v2-upgrade，未合併 main，未部署正式 Pages。
