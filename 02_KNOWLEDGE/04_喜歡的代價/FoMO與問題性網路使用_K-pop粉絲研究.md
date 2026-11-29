@@ -72,3 +72,9 @@ Susaria, R. A., & Pratiwi, P. E. (2024). The Relationship Between Fear Of Missin
 
 - [期刊官方頁面](https://journal.unnes.ac.id/journals/sip/article/view/19530)
 - [官方全文 PDF](https://journal.unnes.ac.id/journals/sip/article/download/19530/2697)
+
+
+## 來源紀錄
+- [S004｜K-pop 粉絲 FoMO 訪談研究](../../01_SOURCES/source_004.md)
+- [S005｜FoMO 心理學基礎與量表研究](../../01_SOURCES/source_005.md)
+- [S006｜FoMO 與問題性網路使用研究](../../01_SOURCES/source_006.md)
