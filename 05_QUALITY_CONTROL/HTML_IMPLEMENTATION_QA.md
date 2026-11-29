@@ -310,3 +310,15 @@
 - [ ] JavaScript 瀏覽器執行、桌面／手機實際版面、鍵盤焦點順序與 Console：尚未實測。
 
 **驗收說明：**本輪為 GitHub 檔案樹比對與 CSS 靜態檢查。連結目標存在不代表瀏覽器一定成功載入；窄螢幕排版也尚未經實機或瀏覽器截圖驗證。
+### V2-16｜Chromium 瀏覽器自動化驗收（2026-11-29）
+
+- [x] 新增 Playwright + Chromium 的 GitHub Actions 自動化流程，僅監看互動地圖相關檔案與測試設定。
+- [x] 桌面視窗 1365×900：確認 9 個節點、8 條關係捷徑可操作；逐一點選節點後詳細內容正常更新。
+- [x] 關係捷徑：點選「前往節點 B」後，B 節點被選取，詳細標題顯示正確。
+- [x] 鍵盤操作：節點可取得焦點，按 Enter 可啟動並更新詳細內容。
+- [x] 連結目標：逐一選取節點，核對 11 個 Wiki 與 13 個研究來源連結均指向 repository 中存在的檔案。
+- [x] 手機視窗 390×844：確認 9 個節點正常建立、關係捷徑可操作，文件寬度沒有超出視窗，關係按鈕沒有超出視窗右側。
+- [x] Playwright 結果：4 passed（2.3s）；GitHub Actions job 與 workflow conclusion 均為 success。
+- [x] 執行紀錄：[Knowledge Map Browser QA](https://github.com/Tina710526/HEART-LAB/actions/runs/46276294167)。
+
+**驗收範圍：**這次已在 GitHub Actions 的 Chromium headless 環境實際載入本分支頁面並執行互動測試，不需要使用者提供截圖。此結果涵蓋 1365×900 與 390×844 兩種視窗尺寸；不等同於所有瀏覽器、所有實體手機與正式 Pages 部署均已驗收。未合併 main，未部署正式 Pages。
