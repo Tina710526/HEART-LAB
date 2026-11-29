@@ -42,8 +42,10 @@ test("all Wiki and source links point to files in the repository", async ({ page
     for (const link of await page.locator("#detail-panel .link-list a").all()) {
       const href = await link.getAttribute("href");
       const decoded = decodeURIComponent(href);
-      const target = path.resolve(process.cwd(), decoded.replace(/^\//, ""));
-      expect(fs.existsSync(target), decoded).toBeTruthy();
+      expect(decoded.endsWith(".html"), decoded).toBeTruthy();
+      const markdownSource = decoded.replace(/\.html$/, ".md");
+      const target = path.resolve(process.cwd(), markdownSource.replace(/^\//, ""));
+      expect(fs.existsSync(target), markdownSource).toBeTruthy();
       if (decoded.startsWith("02_KNOWLEDGE/")) wiki.add(decoded);
       if (decoded.startsWith("01_SOURCES/")) sources.add(decoded);
     }
