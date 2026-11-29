@@ -2,3 +2,7 @@
 
 /* V2：讓簡報末頁的來源入口更清楚 */
 .source-hub-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}.source-hub-links a{display:inline-flex;align-items:center;padding:9px 13px;border:1px solid #dce3f2;border-radius:999px;background:#f7f9ff;color:#52658e;text-decoration:none;font-size:12px;font-weight:800;transition:transform .2s,background .2s}.source-hub-links a:hover{transform:translateY(-2px);background:#eef5ff}.source-drawer li b a{color:inherit;text-decoration:underline;text-decoration-color:#b8c6e2;text-underline-offset:3px}.source-drawer li b a:hover{color:#7185b5}
+
+
+/* V2：互動知識地圖入口 */
+.map-shortcut{display:inline-flex;align-items:center;padding:7px 11px;border:1px solid #e1e8f3;border-radius:999px;background:#f8faff;color:#64769a;text-decoration:none;font-size:11px;font-weight:800;white-space:nowrap;transition:background .2s,border-color .2s}.map-shortcut:hover{background:#edf5ff;border-color:#c9d9ed}@media(max-width:760px){.map-shortcut{font-size:10px;padding:6px 8px}.top-actions{gap:7px}}
