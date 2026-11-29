@@ -65,3 +65,12 @@ Schramm, H., Liebers, N., Biniak, L., & Dettmar, F. (2024). Research trends on p
 - [x] 已確認研究為 281 篇英文與德文研究的描述性回顧。
 - [x] 已記錄 PSI／PSR 區分及主要研究缺口。
 - [x] 已標示非 K-pop 專門研究，避免過度延伸。
+
+
+## 知識地圖與 Wiki 雙向連結
+
+- **知識地圖節點：** B、I
+- **對應知識頁：**
+  - [擬社會互動與擬社會關係](../02_KNOWLEDGE/02_想像中的連結/擬社會互動與擬社會關係.md)
+  - [研究方法與證據判讀](../02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md)
+- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md)｜[研究來源索引](README.md)
