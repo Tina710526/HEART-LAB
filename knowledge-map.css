@@ -12,3 +12,20 @@ footer{display:flex;justify-content:space-between;gap:15px;padding:25px 5px 5px;
 @media(max-width:850px){.explorer{grid-template-columns:1fr}.detail-panel{min-height:350px}.reading-route{grid-template-columns:1fr 1fr}.route-link{grid-column:1/-1}.node-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.map-header{height:60px;padding:0 15px}.brand small{display:none}.map-header nav{gap:12px}.map-header nav a{font-size:10px}.map-shell{width:calc(100% - 22px);padding-top:35px}.intro{margin-bottom:24px}.intro>p:not(.eyebrow){font-size:12px}.node-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.node-card{min-height:120px;padding:13px 11px}.node-card strong{font-size:13px}.map-panel,.detail-panel{padding:17px;border-radius:19px}.panel-heading{align-items:start;flex-direction:column}.reading-route{grid-template-columns:1fr;padding:19px}.route-link{grid-column:auto}.detail-panel{min-height:390px}footer{flex-direction:column;line-height:1.6}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto;transition:none!important}}
+
+
+/* V2-16：節點關係、鍵盤焦點與觸控操作 */
+.node-card:focus-visible,.relation-chip:focus-visible,.map-header a:focus-visible,.link-list a:focus-visible,.route-link:focus-visible{outline:3px solid #7caed5;outline-offset:3px}
+.relation-panel{margin-top:19px;padding:17px 16px 14px;border:1px solid #edf0f6;border-radius:16px;background:linear-gradient(135deg,#fbfdff,#fffafd)}
+.relation-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.relation-heading h3{margin:0;color:#526381;font-size:12px}
+.relation-heading p,.relation-note{margin:0;color:#929db1;font-size:10px;line-height:1.7}
+.relation-list{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0 10px}
+.relation-chip{border:1px dashed #cbd9e8;border-radius:999px;padding:8px 11px;background:#fff;color:#627694;font:inherit;font-size:10px;cursor:pointer;transition:background .18s,border-color .18s}
+.relation-chip[data-kind="stat"]{border-style:solid;border-color:#e7bfd2;background:#fff9fc}
+.relation-chip[data-kind="practice"]{border-color:#c7dfd2;background:#f9fffb}
+.relation-chip:hover{background:#eef6fc;border-color:#9bbbd8}
+.relation-chip[data-kind="stat"]:hover{background:#fff0f6;border-color:#d99ab9}
+.relation-note{border-top:1px solid #edf0f5;padding-top:10px}
+@media(max-width:560px){.relation-panel{padding:14px 12px}.relation-heading{display:block}.relation-heading p{margin-top:5px}.relation-chip{font-size:10px;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.node-card,.relation-chip{transition:none!important}}
