@@ -14,8 +14,10 @@ access: 期刊官方開放 PDF
 Maros, M., & Basek, F. N. A. (2022). Building online social identity and fandom activities of K-pop fans on Twitter. *3L: Language, Linguistics, Literature, 28*(3), 282–295.
 
 - DOI：https://doi.org/10.17576/3L-2022-2803-18
-- 期刊頁面：https://ejournal.ukm.my/3l/article/view/55279
-- 官方全文 PDF：https://ejournals.ukm.my/3l/article/download/55279/13392
+- 期刊原始 DOI：https://doi.org/10.17576/3L-2022-2803-18
+- 原期刊網站目前疑似遭到非論文內容置換：原期刊頁面與下載路徑在本次查核時出現博彩網站內容，因此暫不使用。
+- 可讀取的替代全文 PDF（Semantic Scholar 儲存副本）：https://pdfs.semanticscholar.org/6627/25d6014dc7d102376e70559abef5d1c64c5c.pdf
+- 書目與摘要交叉紀錄（馬來西亞研究資料庫）：https://mysitasi.mohe.gov.my/journal-website/get-meta-article?artId=550bbce2-60b9-11ef-a699-005056a6a970&env=web&jnlId=df8b9a66-5f76-11ef-a699-005056a6a970&template=TEMP002_ARTICLE
 - 文章類型：質性訪談研究；主題分析。
 - 理論架構：Tajfel 的社會認同理論，以及 Bennett 的粉絲活動四個面向。
 
@@ -50,7 +52,16 @@ Maros, M., & Basek, F. N. A. (2022). Building online social identity and fandom 
 - 文中部分百分比是 30 位受訪者的描述，不應解讀為全球粉絲比例。
 
 ## 全文查核範圍
-已由 Universiti Kebangsaan Malaysia 期刊官方 PDF 核對書目、研究目的、理論架構、抽樣與訪談程序、分析方式、主要結果、討論及結論。本文為期刊論文，並非第三方轉載。
+本次透過 Semantic Scholar 可讀取的全文 PDF 核對書目、研究目的、理論架構、抽樣與訪談程序、分析方式及主要結果；並以馬來西亞研究資料庫的書目紀錄交叉確認。原期刊網站目前出現異常內容，故不再將其標示為可正常使用的官方全文入口。
 
 ## 查核狀態
-**全文已核對**：已取得期刊官方完整 PDF，並核對研究方法、樣本、主要結果與研究限制。
+**全文內容已核對（替代副本）**：已讀取 Semantic Scholar 儲存的全文副本並核對研究方法、樣本、主要結果與研究限制；原期刊網站連結異常，已在來源卡明確註記。
+
+
+## 知識地圖與 Wiki 雙向連結
+
+- **知識地圖節點：** C、I
+- **對應知識頁：**
+  - [線上粉絲身分與 fandom 活動](../02_KNOWLEDGE/03_我們的粉絲宇宙/線上粉絲身分與%20fandom%20活動.md)
+  - [研究方法與證據判讀](../02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md)
+- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md)｜[研究來源索引](README.md)

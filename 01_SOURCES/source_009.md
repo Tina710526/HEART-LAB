@@ -50,3 +50,13 @@ Kim, M. S., Wang, S., & Kim, S. (2023). Effects of Online Fan Community Interact
 
 ## 對應知識頁
 - [粉絲認同、社會連結與正向心理社會結果](../02_KNOWLEDGE/03_我們的粉絲宇宙/粉絲認同與正向心理社會結果.md)
+
+
+## 知識地圖與 Wiki 雙向連結
+
+- **知識地圖節點：** C、H、I
+- **對應知識頁：**
+  - [粉絲認同與正向心理社會結果](../02_KNOWLEDGE/03_我們的粉絲宇宙/粉絲認同與正向心理社會結果.md)
+  - [健康追星與心理界線](../02_KNOWLEDGE/05_如何好好地喜歡/健康追星與心理界線.md)
+  - [研究方法與證據判讀](../02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md)
+- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md)｜[研究來源索引](README.md)

@@ -1,0 +1,35 @@
+name: Knowledge Map Browser QA
+
+on:
+  push:
+    branches:
+      - heart-lab-v2-upgrade
+    paths:
+      - "knowledge-map.html"
+      - "knowledge-map.css"
+      - "knowledge-map.js"
+      - "tests/**"
+      - "playwright.config.cjs"
+      - "package.json"
+      - ".github/workflows/knowledge-map-browser-qa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out branch
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run browser tests
+        run: npm run test:browser

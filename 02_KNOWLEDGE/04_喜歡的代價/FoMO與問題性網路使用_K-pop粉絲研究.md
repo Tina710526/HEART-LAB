@@ -3,6 +3,13 @@
 ## 一句話理解
 一項以 318 位印尼 K-pop 粉絲為有效分析樣本的研究發現，錯失恐懼（FoMO）與問題性網路使用（PIU）呈顯著正相關：FoMO 越高，PIU 通常也越高。
 
+
+### 本頁快速導讀
+
+**核心概念：**在該研究樣本中，FoMO 與問題性網路使用分數呈正相關。
+**主要證據：**S006 為 318 位印尼 K-pop 粉絲的問卷相關研究，Spearman's rho = .703。
+**閱讀界線：**相關不等於因果；量表分數不是臨床診斷，研究結果也不代表所有國家的粉絲。
+
 ## 先認識兩個概念
 - **FoMO（Fear of Missing Out，錯失恐懼）**：擔心錯過別人正在經歷的有價值經驗，或害怕跟不上重要資訊與群體動態。
 - **PIU（Problematic Internet Use，問題性網路使用）**：網路使用開始難以控制，並可能干擾生活、休息、人際或日常責任。
@@ -53,8 +60,21 @@ Susaria 與 Pratiwi（2024）以印尼 K-pop 粉絲為對象，採配額抽樣�
 - 摘要寫 318 人，方法段落曾提到 319 人，但統計表格分析 N=318；本頁以有效分析樣本 318 為準並保留此差異。
 - 問卷的中等程度分類不是臨床診斷。
 
+## 延伸閱讀：理解前因、經驗與生活影響
+
+- [FoMO 的心理學基礎與測量](FoMO的心理學基礎與測量.md)：先了解 FoMO 的定義與一般心理學測量。
+- [錯失恐懼與追星社群](錯失恐懼與追星社群.md)：補充少數 K-pop 粉絲的訪談經驗。
+- [健康追星與心理界線](../05_如何好好地喜歡/健康追星與心理界線.md)：思考當資訊追蹤影響生活時，可以怎麼調整。
+- [研究方法與證據判讀](../05_如何好好地喜歡/研究方法與證據判讀.md)：理解相關係數能說明什麼、不能說明什麼。
+
 ## 來源
 Susaria, R. A., & Pratiwi, P. E. (2024). The Relationship Between Fear Of Missing Out With Problematic Internet Use In K-Pop Fans. *Journal of Social and Industrial Psychology, 13*(2), 38–43. https://doi.org/10.15294/sip.v13i2.19530
 
 - [期刊官方頁面](https://journal.unnes.ac.id/journals/sip/article/view/19530)
 - [官方全文 PDF](https://journal.unnes.ac.id/journals/sip/article/download/19530/2697)
+
+
+## 來源紀錄
+- [S004｜K-pop 粉絲 FoMO 訪談研究](../../01_SOURCES/source_004.md)
+- [S005｜FoMO 心理學基礎與量表研究](../../01_SOURCES/source_005.md)
+- [S006｜FoMO 與問題性網路使用研究](../../01_SOURCES/source_006.md)

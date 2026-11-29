@@ -29,6 +29,20 @@ HEART-LAB 以心理學研究為基礎，主要使用 K-pop 粉絲文化作為案
 | 教學內容查核 | [TEACHING_CONTENT_CHECK.md](05_QUALITY_CONTROL/TEACHING_CONTENT_CHECK.md) |
 | HTML 實測紀錄 | [HTML_IMPLEMENTATION_QA.md](05_QUALITY_CONTROL/HTML_IMPLEMENTATION_QA.md) |
 
+## 三、V2 補強成果
+
+本次補交以原版本為基礎，新增更清楚的知識庫導覽與研究來源索引：
+
+- [Wiki 知識庫導覽](02_KNOWLEDGE/README.md)：依五個主題章節列出 11 頁知識頁、核心問題與主要來源。
+- [研究來源索引](01_SOURCES/README.md)：集中整理 S001–S013 的研究主題、年份、方法、樣本重點與查核狀態。
+- [V2 升級紀錄](07_ASSIGNMENT/V2_UPGRADE_PLAN.md)：說明改版範圍、完成判準與後續驗證項目。
+- [AI 工作流程提示詞工具包](07_ASSIGNMENT/AI_WORKFLOW_PROMPT_KIT.md)：提供可重複使用的 Ingest、討論、生成與查核提示詞。
+- [研究追溯表](05_QUALITY_CONTROL/TRACEABILITY_MATRIX.md)：對照來源、Wiki 與 18 頁 HTML 教學內容。
+- [V2 實際執行紀錄](07_ASSIGNMENT/V2_EXECUTION_LOG.md)：列出本次改版項目、靜態檢查及尚待驗證項目。
+- HTML 簡報末頁的來源 ID 可連回各自的研究來源卡，並新增 Wiki 導覽、來源索引與知識地圖入口。
+
+以上 V2 變更目前保存在獨立開發分支 `heart-lab-v2-upgrade`，尚未合併至 main，也尚未部署到正式 Pages 網站。部署前仍須完成程式檢查與人工操作驗證。
+
 ## 三、Wiki 建置成果
 
 - 正式來源共 **13 筆（S001–S013）**。
@@ -85,7 +99,9 @@ HEART-LAB 以心理學研究為基礎，主要使用 K-pop 粉絲文化作為案
 - 按鈕或回饋邏輯錯誤 → 修改 JavaScript，再重新操作測試。
 - 版面問題 → 修改 CSS，再以瀏覽器確認。
 
-完整流程圖與節點說明見 [LLM_WIKI_WORKFLOW.md](07_ASSIGNMENT/LLM_WIKI_WORKFLOW.md)。
+完整流程圖與節點說明見 [LLM_WIKI_WORKFLOW.md](07_ASSIGNMENT/LLM_WIKI_WORKFLOW.md)；可重複使用的提示詞見 [AI_WORKFLOW_PROMPT_KIT.md](07_ASSIGNMENT/AI_WORKFLOW_PROMPT_KIT.md)。
+
+研究來源、Wiki 與簡報的逐項對照見 [TRACEABILITY_MATRIX.md](05_QUALITY_CONTROL/TRACEABILITY_MATRIX.md)，本次改版實際變更見 [V2_EXECUTION_LOG.md](07_ASSIGNMENT/V2_EXECUTION_LOG.md)。
 
 ## 六、實際執行與測試證據
 
@@ -146,7 +162,9 @@ HEART-LAB 以心理學研究為基礎，主要使用 K-pop 粉絲文化作為案
 2. 再看 [02_KNOWLEDGE](https://github.com/Tina710526/HEART-LAB/tree/main/02_KNOWLEDGE)，確認 Wiki 知識頁。
 3. 查看 [KNOWLEDGE_MAP.md](04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md) 與 [CONCEPT_RELATIONS.md](04_KNOWLEDGE_GRAPH/CONCEPT_RELATIONS.md)，確認來源、知識與概念的連結。
 4. 查看 [LLM_WIKI_WORKFLOW.md](07_ASSIGNMENT/LLM_WIKI_WORKFLOW.md) 與 [LLM_DISCUSSION_AND_GENERATION_LOG.md](07_ASSIGNMENT/LLM_DISCUSSION_AND_GENERATION_LOG.md)，確認先討論後生成、Loop／Graph 與反思。
-5. 最後查看 [INGEST_REPORT.md](05_QUALITY_CONTROL/INGEST_REPORT.md)、[TEACHING_CONTENT_CHECK.md](05_QUALITY_CONTROL/TEACHING_CONTENT_CHECK.md) 與 [HTML_IMPLEMENTATION_QA.md](05_QUALITY_CONTROL/HTML_IMPLEMENTATION_QA.md)，確認來源與實測紀錄。
+5. 查看 [TRACEABILITY_MATRIX.md](05_QUALITY_CONTROL/TRACEABILITY_MATRIX.md)，確認研究來源、Wiki 與投影片對照。
+6. 查看 [AI_WORKFLOW_PROMPT_KIT.md](07_ASSIGNMENT/AI_WORKFLOW_PROMPT_KIT.md) 與 [V2_EXECUTION_LOG.md](07_ASSIGNMENT/V2_EXECUTION_LOG.md)，確認 AI 流程、提示詞及改版紀錄。
+7. 最後查看 [INGEST_REPORT.md](05_QUALITY_CONTROL/INGEST_REPORT.md)、[TEACHING_CONTENT_CHECK.md](05_QUALITY_CONTROL/TEACHING_CONTENT_CHECK.md) 與 [HTML_IMPLEMENTATION_QA.md](05_QUALITY_CONTROL/HTML_IMPLEMENTATION_QA.md)，確認來源與實測紀錄。
 
 ---
 

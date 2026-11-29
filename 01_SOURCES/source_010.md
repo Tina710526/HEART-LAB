@@ -43,3 +43,12 @@ Kawakami, N. (2015). Mere exposure effect and the unconscious: Where does liking
 
 ## 對應知識頁
 - [心動的開始：從注意到情感投入](../02_KNOWLEDGE/01_心動的開始/心動的開始_熟悉感與好感.md)
+
+
+## 知識地圖與 Wiki 雙向連結
+
+- **知識地圖節點：** A、I
+- **對應知識頁：**
+  - [心動的開始：熟悉感與好感](../02_KNOWLEDGE/01_心動的開始/心動的開始_熟悉感與好感.md)
+  - [研究方法與證據判讀](../02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md)
+- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md)｜[研究來源索引](README.md)

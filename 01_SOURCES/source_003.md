@@ -62,3 +62,13 @@ Hedberg, N. R. (2024). *K-pop Girlies: An Investigation into Photocard Collectin
 
 ## 延伸閱讀
 - [K-pop 粉絲認同與正向心理社會結果：S002](source_002.md)（出版社正式開放全文已核對）
+
+
+## 知識地圖與 Wiki 雙向連結
+
+- **知識地圖節點：** F、G、I
+- **對應知識頁：**
+  - [小卡收藏的情感與社群意義](../02_KNOWLEDGE/04_喜歡的代價/小卡收藏的情感與社群意義.md)
+  - [粉絲消費心理](../02_KNOWLEDGE/04_喜歡的代價/粉絲消費心理_稀缺感_FoMO與收藏動機.md)
+  - [研究方法與證據判讀](../02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md)
+- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md)｜[研究來源索引](README.md)
