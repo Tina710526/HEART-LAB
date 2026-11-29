@@ -12,7 +12,7 @@ const nodes=[
 ];
 const grid=document.getElementById("node-grid"),panel=document.getElementById("detail-panel"),relationList=document.getElementById("relation-list");
 const palette={blue:"#d8eff9",pink:"#f8dfeb",green:"#dff1e7"};
-function makeLink(label,url){const a=document.createElement("a");a.href=url;a.textContent=label;const arrow=document.createElement("span");arrow.textContent="↗";a.appendChild(arrow);return a;}
+function makeLink(label,url){if(url.endsWith(".md"))url=url.slice(0,-3)+".html";const a=document.createElement("a");a.href=url;a.textContent=label;const arrow=document.createElement("span");arrow.textContent="↗";a.appendChild(arrow);return a;}
 function selectNode(node,button){grid.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
 const wrap=document.createElement("div");wrap.className="detail-content";
 const code=document.createElement("div");code.className="detail-code";code.textContent="NODE "+node.id+"  /  "+node.tag;wrap.appendChild(code);
