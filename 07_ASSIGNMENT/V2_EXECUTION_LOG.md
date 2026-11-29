@@ -200,3 +200,17 @@
 - [ ] 瀏覽器執行與桌機／手機版面實測仍待完成；未合併 main，未部署正式 Pages。
 
 **本輪驗證界線：**僅確認檔案與連結目標、靜態樣式設定；沒有宣稱完成真實瀏覽器視覺驗收。
+### V2-16｜Chromium 瀏覽器自動化驗收（2026-11-29）
+
+- [x] 新增 Playwright 測試設定、4 項瀏覽器測試與 GitHub Actions workflow。
+- [x] Chromium 桌面測試通過：9 個節點、8 條關係捷徑，節點選取與詳細內容更新正常。
+- [x] 關係捷徑點擊可切換到目標節點 B。
+- [x] 鍵盤焦點與 Enter 啟動測試通過。
+- [x] 11 個 Wiki 與 13 個研究來源連結均可對應到分支內實際檔案。
+- [x] 390×844 手機尺寸測試通過，未發現文件水平溢出或關係按鈕超出視窗。
+- [x] GitHub Actions：4 passed（2.3s），workflow success。
+- [ ] 真實手機、其他瀏覽器及正式 Pages 部署環境仍未測試。
+
+測試執行紀錄：https://github.com/Tina710526/HEART-LAB/actions/runs/46276294167
+
+本輪只更新 heart-lab-v2-upgrade 開發分支，未合併 main，未部署正式 GitHub Pages。
