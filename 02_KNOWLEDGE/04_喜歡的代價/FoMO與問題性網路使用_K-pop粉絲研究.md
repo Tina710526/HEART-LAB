@@ -60,6 +60,13 @@ Susaria 與 Pratiwi（2024）以印尼 K-pop 粉絲為對象，採配額抽樣�
 - 摘要寫 318 人，方法段落曾提到 319 人，但統計表格分析 N=318；本頁以有效分析樣本 318 為準並保留此差異。
 - 問卷的中等程度分類不是臨床診斷。
 
+## 延伸閱讀：理解前因、經驗與生活影響
+
+- [FoMO 的心理學基礎與測量](FoMO的心理學基礎與測量.md)：先了解 FoMO 的定義與一般心理學測量。
+- [錯失恐懼與追星社群](錯失恐懼與追星社群.md)：補充少數 K-pop 粉絲的訪談經驗。
+- [健康追星與心理界線](../05_如何好好地喜歡/健康追星與心理界線.md)：思考當資訊追蹤影響生活時，可以怎麼調整。
+- [研究方法與證據判讀](../05_如何好好地喜歡/研究方法與證據判讀.md)：理解相關係數能說明什麼、不能說明什麼。
+
 ## 來源
 Susaria, R. A., & Pratiwi, P. E. (2024). The Relationship Between Fear Of Missing Out With Problematic Internet Use In K-Pop Fans. *Journal of Social and Industrial Psychology, 13*(2), 38–43. https://doi.org/10.15294/sip.v13i2.19530
 
