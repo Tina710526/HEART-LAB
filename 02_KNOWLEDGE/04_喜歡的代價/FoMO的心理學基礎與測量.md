@@ -68,3 +68,9 @@ S005 使用一般成人及大學生樣本，並非 K-pop 粉絲樣本；多數�
 ## 來源
 - Przybylski, A. K., Murayama, K., DeHaan, C. R., & Gladwell, V. (2013). *Motivational, emotional, and behavioral correlates of fear of missing out*. Computers in Human Behavior, 29(4), 1841–1848. https://doi.org/10.1016/j.chb.2013.02.014
 - 原文全文：https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2013_PrzybylskiMurayamaDeHaanGladwell_CIHB.pdf
+
+
+## 來源紀錄
+- [S005｜FoMO 心理學基礎與量表研究](../../01_SOURCES/source_005.md)
+- [S004｜K-pop 粉絲 FoMO 訪談研究](../../01_SOURCES/source_004.md)
+- [S006｜FoMO 與問題性網路使用研究](../../01_SOURCES/source_006.md)
