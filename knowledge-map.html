@@ -25,9 +25,14 @@
       <div class="map-panel">
         <div class="panel-heading"><div><p class="eyebrow">KNOWLEDGE MAP</p><h2>選一顆星球開始探索</h2></div><span class="hint">點選節點查看內容 ↘</span></div>
         <div class="node-grid" id="node-grid" aria-label="知識節點"></div>
+        <section class="relation-panel" aria-labelledby="relation-title">
+          <div class="relation-heading"><h3 id="relation-title">節點之間的關係</h3><p>選一條線索，跳到對應節點繼續探索。</p></div>
+          <div class="relation-list" id="relation-list" aria-label="知識節點關係"></div>
+          <p class="relation-note">虛線概念路徑代表閱讀上的延伸，不代表因果；實線統計關聯僅表示研究中的變項相關。I 是跨主題的證據判讀視角。</p>
+        </section>
         <div class="map-legend"><span><i class="dot dot-blue"></i> 心動與連結</span><span><i class="dot dot-pink"></i> 壓力與消費</span><span><i class="dot dot-green"></i> 生活與研究方法</span></div>
       </div>
-      <aside class="detail-panel" id="detail-panel" aria-live="polite">
+      <aside class="detail-panel" id="detail-panel" aria-live="polite" aria-label="所選節點詳細資訊" tabindex="-1">
         <div class="detail-empty"><span class="detail-star">✧</span><p class="eyebrow">YOUR NEXT DISCOVERY</p><h2>等待你的第一個選擇</h2><p>點選左側任一節點，就會在這裡看到概念簡介、相關研究與延伸閱讀。</p></div>
       </aside>
     </section>
