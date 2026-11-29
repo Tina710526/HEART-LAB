@@ -24,6 +24,13 @@ HEART-LAB 是一份以心理學研究為基礎、以 K-pop 粉絲文化為主要
 - **Wiki 知識頁：** [02_KNOWLEDGE](02_KNOWLEDGE/)
 - **最終繳交導覽：** [SUBMISSION_GUIDE.md](SUBMISSION_GUIDE.md)
 
+## V2 改版成果（開發中）
+
+- [Wiki 知識庫導覽](02_KNOWLEDGE/README.md)：依五個章節整理 11 頁知識頁。
+- [研究來源索引](01_SOURCES/README.md)：集中查找 S001–S013，查看研究類型、樣本與限制。
+- [V2 升級紀錄](07_ASSIGNMENT/V2_UPGRADE_PLAN.md)：記錄改版目標、檔案變更與待驗證項目。
+- V2 目前位於獨立開發分支 `heart-lab-v2-upgrade`，尚未合併至 main，也尚未部署到正式 Pages 網站。
+
 ## 專案資料導覽
 
 | 目錄／文件 | 內容 |
