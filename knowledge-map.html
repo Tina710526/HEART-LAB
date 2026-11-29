@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17264c">
+  <meta name="description" content="HEART-LAB 互動式知識地圖：從心理概念探索 Wiki 知識頁與研究來源。">
+  <title>互動知識地圖｜HEART-LAB 心動研究所</title>
+  <link rel="stylesheet" href="knowledge-map.css">
+</head>
+<body>
+  <div class="glow glow-a" aria-hidden="true"></div><div class="glow glow-b" aria-hidden="true"></div>
+  <header class="map-header">
+    <a class="brand" href="index.html#slide-1"><span>✦</span> HEART-LAB <small>心動研究所</small></a>
+    <nav aria-label="主要導覽"><a href="index.html#slide-18">回到教學簡報</a><a href="02_KNOWLEDGE/README.md">Wiki 知識庫 ↗</a></nav>
+  </header>
+  <main class="map-shell">
+    <section class="intro">
+      <p class="eyebrow">EXPLORE THE KNOWLEDGE UNIVERSE</p>
+      <h1>把心動的線索，<span>一個個連起來。</span></h1>
+      <p>從一個概念開始，看看它如何連到其他心理現象、研究證據，以及可以繼續閱讀的 Wiki 頁面。</p>
+      <div class="intro-meta"><span>✦ 9 個知識節點</span><span>✦ 13 篇研究來源</span><span>✦ 11 頁 Wiki</span></div>
+    </section>
+    <section class="explorer" aria-label="互動式知識地圖">
+      <div class="map-panel">
+        <div class="panel-heading"><div><p class="eyebrow">KNOWLEDGE MAP</p><h2>選一顆星球開始探索</h2></div><span class="hint">點選節點查看內容 ↘</span></div>
+        <div class="node-grid" id="node-grid" aria-label="知識節點"></div>
+        <div class="map-legend"><span><i class="dot dot-blue"></i> 心動與連結</span><span><i class="dot dot-pink"></i> 壓力與消費</span><span><i class="dot dot-green"></i> 生活與研究方法</span></div>
+      </div>
+      <aside class="detail-panel" id="detail-panel" aria-live="polite">
+        <div class="detail-empty"><span class="detail-star">✧</span><p class="eyebrow">YOUR NEXT DISCOVERY</p><h2>等待你的第一個選擇</h2><p>點選左側任一節點，就會在這裡看到概念簡介、相關研究與延伸閱讀。</p></div>
+      </aside>
+    </section>
+    <section class="reading-route">
+      <div><p class="eyebrow">SUGGESTED ROUTE</p><h2>不知道從哪裡開始？</h2><p>可以沿著這條路線慢慢讀，也可以直接跳到最有興趣的主題。</p></div>
+      <ol><li>熟悉感與好感</li><li>擬社會互動與關係</li><li>粉絲認同與社群</li><li>FoMO 與網路使用</li><li>收藏、消費與生活界線</li></ol>
+      <a class="route-link" href="02_KNOWLEDGE/README.md">開啟完整 Wiki 閱讀路線 ↗</a>
+    </section>
+    <footer><span>HEART-LAB｜心動研究所</span><span>研究提供理解的線索，不能替每個人的經驗下定義。✦</span></footer>
+  </main>
+  <script src="knowledge-map.js"></script>
+</body>
+</html>
