@@ -62,6 +62,6 @@ Maros, M., & Basek, F. N. A. (2022). Building online social identity and fandom 
 
 - **知識地圖節點：** C、I
 - **對應知識頁：**
-  - [線上粉絲身分與 fandom 活動](../02_KNOWLEDGE/03_我們的粉絲宇宙/線上粉絲身分與%20fandom%20活動.md)
+  - [線上粉絲身分與 fandom 活動](../02_KNOWLEDGE/03_我們的粉絲宇宙/線上粉絲身分與%20fandom%20活動.html)
   - [研究方法與證據判讀](../02_KNOWLEDGE/05_如何好好地喜歡/研究方法與證據判讀.md)
-- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.md)｜[研究來源索引](README.md)
+- **回到總覽：** [知識地圖](../04_KNOWLEDGE_GRAPH/KNOWLEDGE_MAP.html)｜[研究來源索引](README.md)
