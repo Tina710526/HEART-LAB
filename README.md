@@ -20,6 +20,7 @@ HEART-LAB 是一份以心理學研究為基礎、以 K-pop 粉絲文化為主要
 ## 直接查看成果
 
 - **教學 HTML 簡報：** https://tina710526.github.io/HEART-LAB/#slide-1
+- **互動式知識地圖（V2 開發分支）：** [knowledge-map.html](knowledge-map.html)，可點選 A–I 節點查看概念摘要、研究線索、閱讀限制、Wiki 與來源卡。
 - **GitHub Repository：** https://github.com/Tina710526/HEART-LAB
 - **Wiki 知識頁：** [02_KNOWLEDGE](02_KNOWLEDGE/)
 - **最終繳交導覽：** [SUBMISSION_GUIDE.md](SUBMISSION_GUIDE.md)
@@ -32,7 +33,7 @@ HEART-LAB 是一份以心理學研究為基礎、以 K-pop 粉絲文化為主要
 - [AI 工作流程提示詞工具包](07_ASSIGNMENT/AI_WORKFLOW_PROMPT_KIT.md)：整理 Ingest、討論、生成、反向查核與 HTML 測試提示詞。
 - [研究追溯表](05_QUALITY_CONTROL/TRACEABILITY_MATRIX.md)：對照 13 筆來源、11 頁 Wiki 與 18 頁簡報。
 - [V2 實際執行紀錄](07_ASSIGNMENT/V2_EXECUTION_LOG.md)：記錄每項改版與靜態檢查結果。
-- V2 目前位於獨立開發分支 `heart-lab-v2-upgrade`，尚未合併至 main，也尚未部署到正式 Pages 網站。
+- V2 目前位於獨立開發分支 `heart-lab-v2-upgrade`，尚未合併至 main，也尚未部署到正式 Pages 網站。互動知識地圖已完成開發分支檔案，需待分支預覽／部署後再做瀏覽器實測。
 
 ## 專案資料導覽
 
@@ -46,6 +47,8 @@ HEART-LAB 是一份以心理學研究為基礎、以 K-pop 粉絲文化為主要
 | [06_TEACHING_OUTLINE](06_TEACHING_OUTLINE/) | 學習目標、簡報結構、HTML 規格 |
 | [07_ASSIGNMENT](07_ASSIGNMENT/) | Loop／Graph 執行紀錄、LLM 討論與修訂紀錄 |
 | [index.html](index.html) | 18 頁互動式教學簡報 |
+| [knowledge-map.html](knowledge-map.html) | A–I 互動知識地圖 |
+| [knowledge-map.js](knowledge-map.js)／[knowledge-map.css](knowledge-map.css) | 知識節點資料、互動與版面樣式 |
 
 ## 研究原則
 
