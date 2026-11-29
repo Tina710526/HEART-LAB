@@ -29,6 +29,17 @@ HEART-LAB 以心理學研究為基礎，主要使用 K-pop 粉絲文化作為案
 | 教學內容查核 | [TEACHING_CONTENT_CHECK.md](05_QUALITY_CONTROL/TEACHING_CONTENT_CHECK.md) |
 | HTML 實測紀錄 | [HTML_IMPLEMENTATION_QA.md](05_QUALITY_CONTROL/HTML_IMPLEMENTATION_QA.md) |
 
+## 三、V2 補強成果
+
+本次補交以原版本為基礎，新增更清楚的知識庫導覽與研究來源索引：
+
+- [Wiki 知識庫導覽](02_KNOWLEDGE/README.md)：依五個主題章節列出 11 頁知識頁、核心問題與主要來源。
+- [研究來源索引](01_SOURCES/README.md)：集中整理 S001–S013 的研究主題、年份、方法、樣本重點與查核狀態。
+- [V2 升級紀錄](07_ASSIGNMENT/V2_UPGRADE_PLAN.md)：說明改版範圍、完成判準與後續驗證項目。
+- HTML 簡報末頁的來源 ID 可連回各自的研究來源卡，並新增 Wiki 導覽、來源索引與知識地圖入口。
+
+以上 V2 變更目前保存在獨立開發分支 `heart-lab-v2-upgrade`，尚未合併至 main，也尚未部署到正式 Pages 網站。部署前仍須完成程式檢查與人工操作驗證。
+
 ## 三、Wiki 建置成果
 
 - 正式來源共 **13 筆（S001–S013）**。
