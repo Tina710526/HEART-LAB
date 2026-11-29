@@ -59,6 +59,12 @@ S004（Marseal et al., 2022）直接訪談 K-pop 粉絲，提供了粉絲追蹤�
 ## 研究限制
 S005 使用一般成人及大學生樣本，並非 K-pop 粉絲樣本；多數資料來自單次問卷，無法確定因果關係。作者也建議未來進行實驗及長期研究。解讀時不應把一般社群媒體研究直接當成追星研究。
 
+## 延伸閱讀：從理論走進追星情境
+
+- [錯失恐懼與追星社群](錯失恐懼與追星社群.md)：看 FoMO 如何出現在直播、消息更新與粉絲討論中。
+- [FoMO 與問題性網路使用：K-pop 粉絲研究](FoMO與問題性網路使用_K-pop粉絲研究.md)：接著看 K-pop 粉絲問卷中的統計關聯。
+- [健康追星與心理界線](../05_如何好好地喜歡/健康追星與心理界線.md)：把概念轉成日常自我照顧與界線。
+
 ## 來源
 - Przybylski, A. K., Murayama, K., DeHaan, C. R., & Gladwell, V. (2013). *Motivational, emotional, and behavioral correlates of fear of missing out*. Computers in Human Behavior, 29(4), 1841–1848. https://doi.org/10.1016/j.chb.2013.02.014
 - 原文全文：https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2013_PrzybylskiMurayamaDeHaanGladwell_CIHB.pdf
