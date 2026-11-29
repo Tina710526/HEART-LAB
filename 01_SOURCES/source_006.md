@@ -6,8 +6,9 @@
 - 篇名：The Relationship Between Fear Of Missing Out With Problematic Internet Use In K-Pop Fans
 - 期刊：*Journal of Social and Industrial Psychology*, 13(2), 38–43
 - DOI：https://doi.org/10.15294/sip.v13i2.19530
-- 期刊官方頁面：https://journal.unnes.ac.id/journals/sip/article/view/19530
-- 官方全文 PDF：https://journal.unnes.ac.id/journals/sip/article/download/19530/2697
+- 期刊頁面：https://journal.unnes.ac.id/journals/sip/article/view/19530
+- 可讀取全文 PDF：https://journal.unnes.ac.id/journals/sip/article/download/19530/2697
+- 查核提醒：期刊文章頁目前混有與論文無關的外部垃圾連結；本次已直接開啟 PDF 核對正文，閱讀時優先使用 PDF。
 - 出版日期：2024-12-31
 - 研究類型：量化、相關研究；採配額抽樣與問卷調查。
 
@@ -70,7 +71,7 @@ Spearman's rho = **0.703**，N = **318**，p < .01。也就是在這份研究樣
 
 ## 核對狀態
 - 狀態：**已核對全文**
-- 核對範圍：官方期刊頁、全文 PDF、研究目的、方法、量表、樣本、描述統計、相關分析、結論與限制。
+- 核對範圍：期刊頁書目資訊與可讀取全文 PDF；研究目的、方法、量表、樣本、描述統計、相關分析、結論與限制均以 PDF 正文核對。期刊 HTML 頁含疑似垃圾連結注入，故不作為主要閱讀入口。
 
 
 ## 知識地圖與 Wiki 雙向連結
